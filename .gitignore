@@ -1,0 +1,14 @@
+# Data files: never commit these
+data/
+*.csv
+*.xlsx
+*.xls
+*.paraquet
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+
+# OS junk
+Thumbs.db
+desktop.ini
